@@ -1,0 +1,38 @@
+# Dependencies
+node_modules
+
+# TypeScript build artifacts (rebuilt in container)
+dist
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Editor / OS
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Git
+.git
+.gitignore
+
+# Logs
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Test coverage
+coverage
+
+# Documentation files
+*.md
+!README.md
+
+# Docker files themselves (avoid recursive COPY confusion)
+Dockerfile*
+docker-compose*
